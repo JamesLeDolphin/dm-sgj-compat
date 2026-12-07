@@ -1,0 +1,12 @@
+{
+  "structures": [
+    {
+      "structure": "dmsgjcompat:stargate/milky_way/pedestal/stargate_pedestal_deep_mondite",
+      "weight": 1
+    }
+  ],
+  "placement": {
+     "salt": 1646217471,
+    "type": "sgjourney:stargate_placement"
+  }
+}

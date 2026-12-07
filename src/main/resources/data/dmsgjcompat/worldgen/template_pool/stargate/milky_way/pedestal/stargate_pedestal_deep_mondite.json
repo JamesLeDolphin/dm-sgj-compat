@@ -1,0 +1,15 @@
+{
+	"name": "dmsgjcompat:stargate_pedestal_deep_mondite",
+	"fallback": "minecraft:empty",
+	"elements": [
+		{
+			"weight": 1,
+			"element": {
+				"location": "dmsgjcompat:stargate/milky_way/pedestal/deep_mondite/deep_mondite_stargate_pedestal_1",
+				"processors": "minecraft:empty",
+				"projection": "rigid",
+				"element_type": "minecraft:single_pool_element"
+			}
+		}
+	]
+}

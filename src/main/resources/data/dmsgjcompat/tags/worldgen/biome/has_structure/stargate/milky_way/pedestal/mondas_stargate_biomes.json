@@ -1,0 +1,13 @@
+{
+	"replace": false,
+	
+	"_comment": " This biome tag can specify the biome directly. Or specify another biome tag by starting with # ",
+	"values":
+	[
+		"dalekmod:mondas_forest",
+		"dalekmod:mondas_hills",
+		"dalekmod:mondas_ice_spikes",
+		"dalekmod:mondas_mountains",
+		"dalekmod:mondas_plains"
+	]
+}
