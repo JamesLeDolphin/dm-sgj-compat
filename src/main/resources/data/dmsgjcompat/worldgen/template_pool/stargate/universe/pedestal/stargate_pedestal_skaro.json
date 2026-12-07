@@ -1,0 +1,15 @@
+{
+	"name": "dmsgjcompat:stargate_pedestal_skaro",
+	"fallback": "minecraft:empty",
+	"elements": [
+		{
+			"weight": 1,
+			"element": {
+				"location": "dmsgjcompat:stargate/universe/pedestal/skaro_stargate_pedestal_1",
+				"processors": "minecraft:empty",
+				"projection": "rigid",
+				"element_type": "minecraft:single_pool_element"
+			}
+		}
+	]
+}
